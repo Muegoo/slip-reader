@@ -18,6 +18,7 @@ const (
 	SevenEleven = "7eleven"
 	BBL         = "bbl"
 	Dime        = "dime"
+	KTB         = "ktb"
 	Unknown     = "unknown"
 )
 

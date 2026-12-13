@@ -22,6 +22,7 @@ var rules = []rule{
 	{kind.Paotang, looksLikePaotang},
 	{kind.SevenEleven, looksLikeSevenEleven},
 	{kind.BBL, looksLikeBBL},
+	{kind.KTB, looksLikeKTB},
 	{kind.Dime, looksLikeDime},
 	{kind.TTB, looksLikeTTB},
 }
@@ -57,6 +58,15 @@ func looksLikeBBL(lines []string) bool {
 		head = head[:3]
 	}
 	return hasSubstring(head, "Bangkok Bank") || hasSubstring(head, "ธนาคารกรุงเทพ")
+}
+
+func looksLikeKTB(lines []string) bool {
+	// โลโก้ Krungthai / กรุงไทย อยู่ต้นสลิป (หัว) — เช็คเฉพาะ 4 บรรทัดแรกเพื่อไม่ชนกับชื่อธนาคารผู้รับบนสลิปอื่น
+	head := lines
+	if len(head) > 4 {
+		head = head[:4]
+	}
+	return hasSubstring(head, "Krungthai") || hasSubstring(head, "กรุงไทย")
 }
 
 func looksLikeDime(lines []string) bool {

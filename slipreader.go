@@ -31,6 +31,7 @@ const (
 	IssuerSevenEleven Issuer = kind.SevenEleven // ใบเสร็จใน 7App
 	IssuerBBL         Issuer = kind.BBL         // Bangkok Bank
 	IssuerDime        Issuer = kind.Dime
+	IssuerKTB         Issuer = kind.KTB // Krungthai NEXT
 	IssuerUnknown     Issuer = kind.Unknown
 )
 

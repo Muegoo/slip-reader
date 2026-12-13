@@ -1,0 +1,13 @@
+{
+  "type": "transfer",
+  "issuer": "ktb",
+  "amount_satang": 197000,
+  "occurred_at": "2026-11-01T18:42:00+07:00",
+  "counterparty": "นาย สมหญิง รักดี",
+  "ref": "Ab30fb395e53d4d88",
+  "confidence": {
+    "amount": "high",
+    "counterparty": "high",
+    "occurred_at": "high"
+  }
+}

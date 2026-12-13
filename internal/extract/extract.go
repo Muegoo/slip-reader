@@ -40,6 +40,7 @@ var extractors = map[string]Extractor{
 	kind.TTB:         ttb{},
 	kind.BBL:         bbl{},
 	kind.Dime:        dime{},
+	kind.KTB:         ktb{},
 }
 
 // For คืนตัวแกะฟิลด์ของ issuer นั้น หรือตัวสำรองทั่วไปถ้าไม่รู้จัก
